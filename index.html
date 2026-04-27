@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellator Education | Secretariat Applications</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #050a15; }
+        h1, h2, .serif { font-family: 'Playfair Display', serif; }
+        
+        /* High-end Navy and Gold Theme */
+        .text-gold { color: #d4af37; }
+        .bg-gold { background-color: #d4af37; }
+        .border-gold { border-color: #d4af37; }
+        
+        /* UN Background Layers */
+        .hero-section {
+            background: linear-gradient(rgba(5, 10, 21, 0.8), rgba(5, 10, 21, 0.8)), 
+                        url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80'); /* UN Assembly Hall */
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .un-watermark {
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/ee/UN_emblem_blue.svg');
+            background-repeat: no-repeat;
+            background-position: center;
+            opacity: 0.03;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 4px solid #d4af37;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .perks-bg {
+            background: linear-gradient(rgba(5, 10, 21, 0.9), rgba(5, 10, 21, 0.9)), 
+                        url('https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&q=80'); /* UN Style World Map Background */
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="text-slate-200">
+
+    <!-- Hero Section -->
+    <header class="hero-section min-h-screen flex items-center justify-center text-center px-6 relative overflow-hidden">
+        <div class="un-watermark absolute inset-0"></div>
+        
+        <div class="relative z-10 max-w-5xl">
+            <div class="mb-6 flex justify-center items-center gap-4">
+                <div class="h-[1px] w-12 bg-gold"></div>
+                <span class="uppercase tracking-[0.5em] text-gold font-bold text-xs">Bellator Education</span>
+                <div class="h-[1px] w-12 bg-gold"></div>
+            </div>
+            
+            <h1 class="text-6xl md:text-8xl text-white font-bold mb-6 tracking-tighter">
+                SECRETARIAT <br>
+                <span class="gold-gradient-text italic">Applications</span>
+            </h1>
+            
+            <p class="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-light leading-relaxed">
+                Join an elite global community of leaders. Experience the prestige of the Secretariat and build a future of excellence.
+            </p>
+            
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="https://forms.gle/P1y18wGkkSww7pLY6" target="_blank" class="group relative px-10 py-4 font-bold text-navy transition-all duration-300">
+                    <span class="absolute inset-0 w-full h-full bg-gold rounded-sm transform group-hover:scale-105 transition-transform"></span>
+                    <span class="relative text-slate-900 uppercase tracking-widest text-sm">Apply Now</span>
+                </a>
+                <p class="text-slate-500 text-sm italic">Scroll to explore your journey ↓</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Perks Section -->
+    <section class="perks-bg py-24 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-white">Exclusive <span class="text-gold">Perks</span></h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <!-- Group Image -->
+                <div class="relative group">
+                    <div class="absolute -inset-2 bg-gold/20 blur-xl opacity-50 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative border-2 border-gold/30 p-2 rounded-lg bg-navy/50">
+                        <!-- REPLACE THE SRC BELOW WITH YOUR IMAGE FILE -->
+                        <img src="https://i.postimg.cc/qMk67641/064a8379-7793-4518-9881-20b37d49a678.jpg" alt="Bellator Team" class="rounded shadow-2xl w-full">
+                    </div>
+                    <div class="mt-4 flex items-center gap-2">
+                        <div class="w-2 h-2 rounded-full bg-gold animate-pulse"></div>
+                        <p class="text-xs text-gold uppercase tracking-tighter">Our Bellator 2.0 Secretariat Team</p>
+                    </div>
+                </div>
+
+                <!-- Perks List -->
+                <div class="grid gap-4">
+                    <div class="glass-card p-6">
+                        <h3 class="text-gold font-bold mb-1">Official Accreditation</h3>
+                        <p class="text-sm text-slate-400">Letter of Appointment & Recommendation (Registered under MSMED Act 2006, Govt. of India).</p>
+                    </div>
+                    
+                    <div class="glass-card p-6">
+                        <h3 class="text-gold font-bold mb-1">Elite Gift Hampers</h3>
+                        <p class="text-sm text-slate-400">Sneakers (worth 10k), Amazon gift cards, and Canva Pro for top performers.</p>
+                    </div>
+
+                    <div class="glass-card p-6">
+                        <h3 class="text-gold font-bold mb-1">Monetary Rewards</h3>
+                        <p class="text-sm text-slate-400">Per delegate remuneration up to INR 300/- and OTT Subscriptions (worth 3000/-).</p>
+                    </div>
+
+                    <div class="glass-card p-6">
+                        <h3 class="text-gold font-bold mb-1">Direct Mentorship</h3>
+                        <p class="text-sm text-slate-400">Free 1-on-1 career sessions with senior students from top-tier Indian colleges.</p>
+                    </div>
+
+                    <div class="glass-card p-6">
+                        <h3 class="text-gold font-bold mb-1">Unbiased Positions</h3>
+                        <p class="text-sm text-slate-400">Fair allotment of positions and priority in all future Bellator Education events.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section (UN Style Glassmorphism) -->
+    <section class="py-24 px-6 bg-[#050a15] relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-gold/5 rounded-full blur-[100px]"></div>
+        <div class="max-w-6xl mx-auto glass-card border-none rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/3">
+                <div class="relative">
+                    <div class="absolute inset-0 border-2 border-gold translate-x-4 translate-y-4 rounded-xl"></div>
+                    <!-- Placeholder for Founder Image -->
+                    <img src="https://i.postimg.cc/D0CxNk78/F2D1B36C-3023-4291-BF12-B95D9684CCA0.jpg" alt="Avichal Dalal" class="relative rounded-xl grayscale hover:grayscale-0 transition-all duration-700">
+                </div>
+            </div>
+            <div class="w-full md:w-2/3">
+                <span class="text-6xl text-gold/20 serif font-bold">“</span>
+                <p class="serif italic text-2xl md:text-4xl text-white mb-8 -mt-10 leading-snug">
+                    The heart of our success is our <span class="text-gold">Secretariat</span>. Behind every student’s achievement is a team whose passion turns vision into reality.
+                </p>
+                <div>
+                    <h4 class="text-xl font-bold text-gold tracking-widest uppercase">Avichal Dalal</h4>
+                    <p class="text-slate-500 text-sm uppercase">Founder, Bellator Education</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <footer class="py-24 px-6 text-center border-t border-white/5">
+        <div class="max-w-3xl mx-auto">
+            <h3 class="text-4xl font-bold text-white mb-6">Fortifying Minds, Building Futures</h3>
+            <p class="text-slate-400 mb-12">Don't miss the opportunity to lead in the next Bellator event.</p>
+            
+            <a href="https://forms.gle/P1y18wGkkSww7pLY6" target="_blank" class="inline-block border border-gold text-gold hover:bg-gold hover:text-navy px-12 py-4 rounded-full transition-all duration-300 font-bold uppercase tracking-[0.2em] text-sm shadow-[0_0_20px_rgba(212,175,55,0.2)]">
+                Fill The Form Now
+            </a>
+            
+            <div class="mt-20 flex flex-col items-center">
+                <div class="w-12 h-12 border border-gold/30 rounded-full flex items-center justify-center mb-4">
+                    <span class="text-gold text-xs font-bold">BE</span>
+                </div>
+                <p class="text-slate-600 text-[10px] uppercase tracking-[0.5em]">Registered under MSMED Act 2006</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
